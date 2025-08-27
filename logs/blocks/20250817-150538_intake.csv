@@ -1,0 +1,9 @@
+session_id,timestamp_iso,block,trial,qid,type,target_id,label,freq,confidence,snr_db,rt_ms,canceled,reason,note
+9141a735,2025-08-17T15:05:21.100199+09:00,intake,0,,decision,opt3,腹,15,1,,780,0,,local_fallback
+9141a735,2025-08-17T15:05:24.270705+09:00,intake,1,,decision,opt1,なし,12,1,,2547,0,,local_fallback
+9141a735,2025-08-17T15:05:25.787890+09:00,intake,2,,decision,opt1,なし,12,1,,906,0,,local_fallback
+9141a735,2025-08-17T15:05:27.286305+09:00,intake,3,,decision,opt1,なし,12,1,,875,0,,local_fallback
+9141a735,2025-08-17T15:05:30.410985+09:00,intake,4,,decision,opt4,強い,20,1,,2516,0,,local_fallback
+9141a735,2025-08-17T15:05:31.400692+09:00,intake,5,,decision,opt3,ほとんどとれていない,10,1,,358,0,,local_fallback
+9141a735,2025-08-17T15:05:35.051406+09:00,intake,6,,decision,opt1,ふだん通り,12,1,,3031,0,,local_fallback
+9141a735,2025-08-17T15:05:38.989594+09:00,intake,7,,decision,opt2,はい,10,1,,3327,0,,local_fallback

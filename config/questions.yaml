@@ -1,0 +1,240 @@
+# config/questions.yaml
+# 目的:
+#   自身の不調を言語化しづらい人が、最大4択の簡潔な設問に複数回回答することで
+#   医師・介護者が体調の推移と介入ポイントを把握できるようにする。
+#
+# 設計上の注意:
+#   - 4択は「なし, 少し, 中等度, 強い」で統一（例外: 3択, 2択）
+#   - 周波数（SSVEP）は固定:
+#       FOUR_OPTS  = [12, 10, 15, 20]
+#       THREE_OPTS = [12, 15, 10]
+#       TWO_OPTS   = [12, 10]
+#   - layout は row2/row3/row4 を使用（SRA 側で opt1..optN に同順で割当）
+
+blocks:
+  # 初回インテーク：網羅的に確認（トリアージ要素を含む）
+  - id: intake
+    isi_ms: 600
+    trials:
+      - qid: pain_location_r0
+        type: nway
+        text: "痛みを一番強く感じる場所は？"
+        # 胸部を独立選択肢として明示（トリアージ目的）
+        options: [胸, 頭/顔, 腹, 背中/腰/手足]
+        layout: row4
+        freqs: [12, 10, 15, 20]
+
+      - qid: chest_pain_severity_r0
+        type: nway
+        text: "胸の痛み（しめつけ・圧迫感など）は？"
+        options: [なし, 少し, 中等度, 強い]
+        layout: row4
+        freqs: [12, 10, 15, 20]
+
+      - qid: breath_r0
+        type: nway
+        text: "息苦しさは？"
+        options: [なし, 少し, 中等度, 強い]
+        layout: row4
+        freqs: [12, 10, 15, 20]
+
+      - qid: dizziness_type_r0
+        type: nway
+        text: "めまい・ふらつきは？"
+        options: [なし, 立ち上がった時だけ, 常に/動くと悪化]
+        layout: row3
+        freqs: [12, 15, 10]
+
+      - qid: fatigue_r0
+        type: nway
+        text: "つかれ（だるさ）は？"
+        options: [なし, 少し, 中等度, 強い]
+        layout: row4
+        freqs: [12, 10, 15, 20]
+
+      - qid: intake_status_r0
+        type: nway
+        text: "食事・水分の摂取は？"
+        options: [ふつうにとれている, すこし減った, ほとんどとれていない]
+        layout: row3
+        freqs: [12, 15, 10]
+
+      - qid: activity_level_r0
+        type: nway
+        text: "活動度（普段と比べて）は？"
+        options: [ふだん通り, やや低下, 半分以下, 横になりがち]
+        layout: row4
+        freqs: [12, 10, 15, 20]
+
+      - qid: need_help_r0
+        type: yesno
+        text: "いま介助（手助け）が必要ですか？"
+        options: [いいえ, はい]
+        layout: row2
+        freqs: [12, 10]
+
+  # モニタリング round 1：要点を反復
+  - id: monitor_round1
+    isi_ms: 600
+    trials:
+      - qid: chest_pain_severity_r1
+        type: nway
+        text: "胸の痛みは？"
+        options: [なし, 少し, 中等度, 強い]
+        layout: row4
+        freqs: [12, 10, 15, 20]
+
+      - qid: breath_r1
+        type: nway
+        text: "息苦しさは？"
+        options: [なし, 少し, 中等度, 強い]
+        layout: row4
+        freqs: [12, 10, 15, 20]
+
+      - qid: fatigue_r1
+        type: nway
+        text: "つかれ（だるさ）は？"
+        options: [なし, 少し, 中等度, 強い]
+        layout: row4
+        freqs: [12, 10, 15, 20]
+
+      - qid: dizziness_type_r1
+        type: nway
+        text: "めまい・ふらつきは？"
+        options: [なし, 立ち上がった時だけ, 常に/動くと悪化]
+        layout: row3
+        freqs: [12, 15, 10]
+
+      - qid: intake_status_r1
+        type: nway
+        text: "食事・水分の摂取は？"
+        options: [ふつうにとれている, すこし減った, ほとんどとれていない]
+        layout: row3
+        freqs: [12, 15, 10]
+
+      - qid: activity_level_r1
+        type: nway
+        text: "活動度は？"
+        options: [ふだん通り, やや低下, 半分以下, 横になりがち]
+        layout: row4
+        freqs: [12, 10, 15, 20]
+
+      - qid: overall_trend_r1
+        type: nway
+        text: "前回より全体として？"
+        options: [改善, 同じ, 悪化, わからない]
+        layout: row4
+        freqs: [12, 10, 15, 20]
+
+  # モニタリング round 2
+  - id: monitor_round2
+    isi_ms: 600
+    trials:
+      - qid: chest_pain_severity_r2
+        type: nway
+        text: "胸の痛みは？"
+        options: [なし, 少し, 中等度, 強い]
+        layout: row4
+        freqs: [12, 10, 15, 20]
+
+      - qid: breath_r2
+        type: nway
+        text: "息苦しさは？"
+        options: [なし, 少し, 中等度, 強い]
+        layout: row4
+        freqs: [12, 10, 15, 20]
+
+      - qid: fatigue_r2
+        type: nway
+        text: "つかれ（だるさ）は？"
+        options: [なし, 少し, 中等度, 強い]
+        layout: row4
+        freqs: [12, 10, 15, 20]
+
+      - qid: dizziness_type_r2
+        type: nway
+        text: "めまい・ふらつきは？"
+        options: [なし, 立ち上がった時だけ, 常に/動くと悪化]
+        layout: row3
+        freqs: [12, 15, 10]
+
+      - qid: intake_status_r2
+        type: nway
+        text: "食事・水分の摂取は？"
+        options: [ふつうにとれている, すこし減った, ほとんどとれていない]
+        layout: row3
+        freqs: [12, 15, 10]
+
+      - qid: activity_level_r2
+        type: nway
+        text: "活動度は？"
+        options: [ふだん通り, やや低下, 半分以下, 横になりがち]
+        layout: row4
+        freqs: [12, 10, 15, 20]
+
+      - qid: overall_trend_r2
+        type: nway
+        text: "前回より全体として？"
+        options: [改善, 同じ, 悪化, わからない]
+        layout: row4
+        freqs: [12, 10, 15, 20]
+
+  # モニタリング round 3（必要であれば介入判断前の最終確認）
+  - id: monitor_round3
+    isi_ms: 600
+    trials:
+      - qid: chest_pain_severity_r3
+        type: nway
+        text: "胸の痛みは？"
+        options: [なし, 少し, 中等度, 強い]
+        layout: row4
+        freqs: [12, 10, 15, 20]
+
+      - qid: breath_r3
+        type: nway
+        text: "息苦しさは？"
+        options: [なし, 少し, 中等度, 強い]
+        layout: row4
+        freqs: [12, 10, 15, 20]
+
+      - qid: fatigue_r3
+        type: nway
+        text: "つかれ（だるさ）は？"
+        options: [なし, 少し, 中等度, 強い]
+        layout: row4
+        freqs: [12, 10, 15, 20]
+
+      - qid: dizziness_type_r3
+        type: nway
+        text: "めまい・ふらつきは？"
+        options: [なし, 立ち上がった時だけ, 常に/動くと悪化]
+        layout: row3
+        freqs: [12, 15, 10]
+
+      - qid: intake_status_r3
+        type: nway
+        text: "食事・水分の摂取は？"
+        options: [ふつうにとれている, すこし減った, ほとんどとれていない]
+        layout: row3
+        freqs: [12, 15, 10]
+
+      - qid: activity_level_r3
+        type: nway
+        text: "活動度は？"
+        options: [ふだん通り, やや低下, 半分以下, 横になりがち]
+        layout: row4
+        freqs: [12, 10, 15, 20]
+
+      - qid: need_help_r3
+        type: yesno
+        text: "いま介助（手助け）が必要ですか？"
+        options: [いいえ, はい]
+        layout: row2
+        freqs: [12, 10]
+
+      - qid: overall_trend_r3
+        type: nway
+        text: "前回より全体として？"
+        options: [改善, 同じ, 悪化, わからない]
+        layout: row4
+        freqs: [12, 10, 15, 20]

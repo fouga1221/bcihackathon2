@@ -1,0 +1,8 @@
+session_id,timestamp_iso,block,trial,qid,type,target_id,label,freq,confidence,snr_db,rt_ms,canceled,reason,note
+6966d743,2025-08-17T14:59:25.599219+09:00,monitor_round2,0,,decision,opt2,少し,10,1,,3108,0,,local_fallback
+6966d743,2025-08-17T14:59:27.115975+09:00,monitor_round2,1,,decision,opt2,少し,10,1,,891,0,,local_fallback
+6966d743,2025-08-17T14:59:30.807538+09:00,monitor_round2,2,,decision,opt1,なし,12,1,,3078,0,,local_fallback
+6966d743,2025-08-17T14:59:32.336042+09:00,monitor_round2,3,,decision,opt1,なし,12,1,,921,0,,local_fallback
+6966d743,2025-08-17T14:59:35.476654+09:00,monitor_round2,4,,decision,opt1,ふつうにとれている,12,1,,2530,0,,local_fallback
+6966d743,2025-08-17T14:59:37.038815+09:00,monitor_round2,5,,decision,opt1,ふだん通り,12,1,,953,0,,local_fallback
+6966d743,2025-08-17T14:59:40.196965+09:00,monitor_round2,6,,decision,opt4,わからない,20,1,,2547,0,,local_fallback

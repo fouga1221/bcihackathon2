@@ -1,0 +1,9 @@
+session_id,timestamp_iso,block,trial,qid,type,target_id,label,freq,confidence,snr_db,rt_ms,canceled,reason,note
+6375e961,2025-08-17T18:51:23.432732+09:00,intake,0,,decision,opt4,背中/腰/手足,20,1,,5125,0,,local_fallback
+6375e961,2025-08-17T18:51:26.985026+09:00,intake,1,,decision,opt4,強い,20,1,,2921,0,,local_fallback
+6375e961,2025-08-17T18:51:30.539828+09:00,intake,2,,decision,opt4,強い,20,1,,2952,0,,local_fallback
+6375e961,2025-08-17T18:51:35.931487+09:00,intake,3,,decision,opt2,立ち上がった時だけ,15,1,,4766,0,,local_fallback
+6375e961,2025-08-17T18:51:40.510146+09:00,intake,4,,decision,opt4,強い,20,1,,3968,0,,local_fallback
+6375e961,2025-08-17T18:51:45.418400+09:00,intake,5,,decision,opt2,すこし減った,15,1,,4281,0,,local_fallback
+6375e961,2025-08-17T18:51:48.985112+09:00,intake,6,,decision,opt3,半分以下,15,1,,2953,0,,local_fallback
+6375e961,2025-08-17T18:51:54.166515+09:00,intake,7,,decision,opt2,はい,10,1,,4577,0,,local_fallback

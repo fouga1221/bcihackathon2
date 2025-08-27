@@ -1,0 +1,9 @@
+session_id,timestamp_iso,block,trial,qid,type,target_id,label,freq,confidence,snr_db,rt_ms,canceled,reason,note
+2f16b389,2025-08-17T15:33:03.460982+09:00,intake,0,,decision,opt3,腹,15,1,,2125,0,,local_fallback
+2f16b389,2025-08-17T15:33:05.007377+09:00,intake,1,,decision,opt3,中等度,15,1,,922,0,,local_fallback
+2f16b389,2025-08-17T15:33:08.148960+09:00,intake,2,,decision,opt4,強い,20,1,,2531,0,,local_fallback
+2f16b389,2025-08-17T15:33:11.257102+09:00,intake,3,,decision,opt3,常に/動くと悪化,10,1,,2485,0,,local_fallback
+2f16b389,2025-08-17T15:33:12.805712+09:00,intake,4,,decision,opt2,少し,10,1,,937,0,,local_fallback
+2f16b389,2025-08-17T15:33:16.398366+09:00,intake,5,,decision,opt1,ふつうにとれている,12,1,,2968,0,,local_fallback
+2f16b389,2025-08-17T15:33:20.287596+09:00,intake,6,,decision,opt2,やや低下,10,1,,3266,0,,local_fallback
+2f16b389,2025-08-17T15:33:21.854860+09:00,intake,7,,decision,opt2,はい,10,1,,952,0,,local_fallback

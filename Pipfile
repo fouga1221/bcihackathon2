@@ -1,0 +1,29 @@
+[requires]
+python_version = "3.11"
+
+[packages]
+# GUI
+PySide6 = ">=6.7,<6.8"
+
+# WSクライアント（Overlayと同一系統／v12系に合わせる）
+websockets = ">=12,<13"
+
+# 設定ファイル（questions.yaml）
+PyYAML = ">=6,<7"
+
+# Qt×asyncio 併用（UIとWSを同ループで回す）
+qasync = ">=0.27,<0.28"
+
+# Windows でのタイムゾーン解決用（zoneinfoのバックフィル）
+tzdata = {version = "*", markers = "platform_system == 'Windows'"}
+
+[dev-packages]
+black = ">=24.4,<25"
+ruff = ">=0.5,<0.6"
+mypy = ">=1.10,<1.12"
+pytest = ">=8,<9"
+pytest-asyncio = ">=0.23,<0.24"
+types-PyYAML = "*"
+
+[scripts]
+run = "python -m app.run_sra --ws ws://127.0.0.1:9414/v1 --questions config/questions.yaml"
